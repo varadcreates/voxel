@@ -1,0 +1,6 @@
+interface:
+  display_name: "Voxel Lyric Director"
+  short_description: "Story-led 3D reels with lyrics built into the scene"
+  default_prompt: "Use $voxel-lyric-director to turn the supplied song into a performed story, design the camera handoffs and build the words into the voxel world."
+policy:
+  allow_implicit_invocation: true

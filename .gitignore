@@ -1,0 +1,33 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+.DS_Store
+# Private input, project copies and exports
+projects/
+private/
+inputs/
+out/
+dist/
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.m4a
+*.aac
+*.mov
+*.mp4
+*.webm
+*.mkv
+*.zip
+*.npy
+*.npz
+*.log

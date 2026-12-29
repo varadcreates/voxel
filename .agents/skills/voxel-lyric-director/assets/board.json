@@ -1,0 +1,22 @@
+{
+ "title":"Two banks · silent staging test", "duration":7, "fps":30,
+ "premise":"The letter someone hesitates to send becomes the path across the water.",
+ "cast":"Teal coat on the west bank and saffron skirt on the east. Cream paper, red seam.",
+ "payoff":"They step toward each other. The seam remains underfoot.",
+ "lyrics":"एक चिट्ठी\nदो किनारे\nफिर साथ",
+ "cues":[[0.32,"एक"],[0.91,"चिट्ठी"],[2.55,"दो"],[3.14,"किनारे"],[5.04,"फिर"],[5.62,"साथ"]],
+ "beats":[
+ {"at":0,"until":2.23,"ids":[0,1],"meaning":"A message waiting to travel.",
+ "place":"Two islands at sunset","before":"An unsent folded letter","action":"Raise a hand and release the paper","reaction":"The receiver follows it with her eyes","after":"An unfolding letter",
+ "anchor":"Behind the gap above the water","surface":"Ivory cubes suspended in the open span","reveal":"Cubes gather one word at a time","out":1.98,"read":[1.07,1.86],
+ "camera":"Drift down from left to right, keep the red line visible","bridge":{"object":"paper edge","to":"first plank","axis":"right","start":1.91,"peak":2.23,"end":2.53}},
+ {"at":2.23,"until":4.59,"ids":[2,3],"meaning":"There are still two sides.",
+ "place":"Air above the gap","before":"An unfolding letter","action":"Paper unfolds across the gap in sequence","reaction":"Both step onto the completed sections","after":"Two people on a paper bridge",
+ "anchor":"Shallow arc along the rear edge of the bridge above the actors","surface":"Rose faces with dark red returns","reveal":"Left and right tokens complete the arc","out":4.22,"read":[3.34,4.07],
+ "camera":"Climb on the paper arc and bank back toward center","bridge":{"object":"red rule across paper","to":"line joining the two figures","axis":"in","start":4.27,"peak":4.59,"end":4.94}},
+ {"at":4.59,"until":7,"ids":[4,5],"meaning":"They choose to meet.",
+ "place":"Center of the bridge at dusk","before":"Two people on a paper bridge","action":"Close the distance and reach out","reaction":"Both smile and tip their heads","after":"A shared crossing",
+ "anchor":"Behind the pair between the two lamps","surface":"Warm gold cubes","reveal":"Two words converge in one span","out":6.74,"read":[5.87,6.64],
+ "camera":"Settle level, creep forward with space over their heads","bridge":null}
+ ]
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two banks · Voxel Lyric Director</title>
+<style>
+@font-face{font-family:Baloo;font-weight:800;src:url(vendor/Baloo2-ExtraBold.ttf)}
+body{margin:0;background:#121126;color:white;display:grid;place-items:center;min-height:100dvh}
+canvas{display:block;max-height:100dvh;max-width:100%;height:auto}
+output{font:1rem system-ui}
+</style>
+<canvas aria-label="A paper bridge joins two islands"></canvas><output hidden></output>
+<script type="module">
+try {
+  const {build} = await import('./film.js');
+  const q = new URLSearchParams(location.search);
+  const cv = document.querySelector('canvas');
+  await document.fonts.load('800 100px Baloo','एक चिट्ठी');
+  const board = await (await fetch('./board.json')).json();
+  const w = Number(q.get('w')) || 540;
+  const movie = build(cv,w,Number(q.get('h')) || w*16/9,board);
+  window.dur = board.duration;
+  window.audit = movie.audit;
+  window.frame = (t,quality=.98) => {
+    movie.draw(t);
+    return cv.toDataURL('image/jpeg',quality);
+  };
+  if (!q.has('export')) {
+    const start = performance.now();
+    function tick(now) {
+      movie.draw(((now-start)/1000)%board.duration);
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+} catch(e) {
+  window.err=String(e.stack || e);
+  const msg = document.querySelector('output');
+  msg.hidden=false; msg.textContent=window.err;
+} finally {window.ready=true}
+</script>
+</html>

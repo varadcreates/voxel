@@ -1,0 +1,7 @@
+* text=auto
+*.py text eol=lf
+*.mjs text eol=lf
+*.ttf binary
+*.jpg binary
+*.png binary
+**/vendor/* -text linguist-vendored
